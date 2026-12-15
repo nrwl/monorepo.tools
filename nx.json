@@ -57,7 +57,7 @@
     "default": ["{projectRoot}/**/*", "sharedGlobals"],
     "sharedGlobals": [
       "{workspaceRoot}/babel.config.json",
-      "{workspaceRoot}/.github/workflows/ci.yml"
+      "{workspaceRoot}/.nx/pipelines/ci.yaml"
     ],
     "production": [
       "default",
@@ -68,7 +68,8 @@
       "!{projectRoot}/src/test-setup.[jt]s"
     ]
   },
-  "nxCloudAccessToken": "ZTFhODAyMzUtNDk2NC00NDQ0LTgxMzMtMzU1YjI1MTMwNGU0fHJlYWQtd3JpdGU=",
   "useInferencePlugins": false,
-  "defaultBase": "main"
+  "defaultBase": "main",
+  "nxCloudId": "6b210ae789272ea3c826555a",
+  "nxCloudUrl": "https://staging.nx.app"
 }
