@@ -40,7 +40,7 @@ workflows:
     # Workers start with every run, so large runs can finish sooner and runs usually use more credits.
     # Setup in the init-steps above runs on workers too.
     # https://nx.dev/docs/reference/nx-cloud/ci-config#jobsjobworkers
-    # workers: 3
+    workers: 3
     steps:
       - name: Run affected tasks
         script: |
